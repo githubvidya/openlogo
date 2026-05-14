@@ -1,0 +1,13 @@
+.page-loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100%;
+  background-color: var(--color-background-primary, #ffffff);
+  z-index: 9999;
+}
+
+[data-theme="dark"] .page-loader-container {
+  background-color: var(--color-background-primary, #1e1e1e);
+}

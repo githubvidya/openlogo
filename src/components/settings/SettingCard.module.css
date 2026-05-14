@@ -1,0 +1,40 @@
+.settings-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  height: 100%;
+}
+
+.action-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.action-section:not(:last-child) {
+  padding-bottom: 1.5rem;
+}
+
+.action-text {
+  color: var(--description);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.action-button {
+  width: 100%;
+  padding: 0.75rem;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .settings-container {
+    gap: 1rem;
+  }
+}
+
+.action-button button[class*="danger"] {
+  color: var(--white);
+}

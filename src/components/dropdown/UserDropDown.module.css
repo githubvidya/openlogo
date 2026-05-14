@@ -1,0 +1,93 @@
+.wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.profile-button {
+  border: 0.0625rem solid var(--border-color);
+  background-color: var(--white);
+  color: var(--description);
+  border-radius: 50%;
+  width: 2.5rem;
+  height: 2.5rem;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  box-shadow: 0 0.0625rem 0.1875rem rgba(0, 0, 0, 0.1);
+  outline: none;
+}
+
+.profile-button:hover {
+  background-color: var(--primary-focus);
+  border-color: var(--border-color);
+  color: var(--black);
+}
+
+.profile-button:active,
+.profile-button:focus {
+  background-color: var(--white);
+  border-color: var(--border-color);
+  color: var(--description);
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: calc(100% + 0.3125rem);
+  right: 0;
+  background-color: var(--white);
+  border: 0.0625rem solid var(--border-color);
+  border-radius: var(--bradius);
+  box-shadow: var(--shadow);
+  width: 10rem;
+  padding: 0.5rem 0;
+  z-index: 1000;
+  animation: slideDown 0.2s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-0.5rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.items {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 0.625rem 1rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--description);
+  text-decoration: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.2s ease;
+}
+
+.items:hover {
+  color: var(--primary);
+  background-color: var(--primary-focus);
+}
+
+.items.active {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.divider {
+  height: 0.0625rem;
+  background-color: var(--border-color);
+  margin: 0.25rem 0;
+}

@@ -1,0 +1,158 @@
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.key-icon {
+  width: 40px;
+  height: 40px;
+  background-color: #e0e7ff;
+  color: var(--primary);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.card-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--black);
+  margin: 0;
+}
+
+.card-description {
+  color: var(--description);
+  font-size: 0.875rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+}
+
+.api-key-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--description);
+  margin: 0;
+}
+
+.expiry-dropdown,
+.expiry-dropdown * {
+  width: 100% !important;
+  max-width: 100% !important;
+  flex: 1 !important;
+  min-width: 0 !important;
+}
+
+.expiry-dropdown > div:first-child,
+.expiry-dropdown button,
+.expiry-dropdown [role="button"] {
+  width: 100% !important;
+  display: flex !important;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.api-key-modal {
+  padding: 1rem 0;
+}
+
+.api-key-modal h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--black);
+  margin: 0 0 0.75rem 0;
+}
+
+.api-key-modal p {
+  font-size: 0.875rem;
+  color: var(--description);
+  margin: 0 0 1.25rem 0;
+  line-height: 1.5;
+}
+
+.key-display {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background-color: var(--table-background);
+  border: var(--border);
+  border-radius: 8px;
+  padding: 0.875rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.key-display code {
+  flex: 1;
+  font-family: "Monaco", "Menlo", "Ubuntu Mono", monospace;
+  font-size: 0.875rem;
+  color: var(--black);
+  word-break: break-all;
+  background: transparent;
+  padding: 0;
+  border: none;
+}
+
+.icon-wrapper {
+  display: flex;
+  align-items: center;
+}
+
+.icon-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.375rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+.icon-button:hover {
+  background-color: var(--border-color);
+}
+
+.copy-icon {
+  width: 18px;
+  height: 18px;
+}
+
+@media screen and (max-width: 768px) {
+  .key-display {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .key-display code {
+    font-size: 0.75rem;
+  }
+
+  .icon-wrapper {
+    justify-content: center;
+    margin-top: 0.5rem;
+  }
+}
